@@ -1,0 +1,36 @@
+# Compiled binaries
+screenshot_tracker
+*.o
+*.out
+*.exe
+
+# Temporary runtime files
+/tmp/recent_screenshot.txt
+/tmp/gemini_response.txt
+
+# Build artifacts
+*.a
+*.so
+*.dylib
+
+# Editor backup files
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Environment configuration (contains secrets)
+.env
+config.sh
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Linux
+*.core
